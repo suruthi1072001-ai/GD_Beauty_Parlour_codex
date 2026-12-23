@@ -27,6 +27,10 @@
             <a class="nav-link active" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="services.html">Services</a><a class="nav-link" href="contact.html">Contact</a><div class="language-picker" ng-class="{open:salon.languageMenuOpen}" ng-click="$event.stopPropagation()"><button type="button" class="language-toggle" aria-label="Choose language" ng-attr-aria-expanded="{{salon.languageMenuOpen}}" ng-click="salon.toggleLanguageMenu()"><i class="bi bi-globe2"></i><span ng-bind="salon.languageLabel()"></span><i class="bi bi-chevron-down language-chevron"></i></button><div class="language-menu" ng-show="salon.languageMenuOpen"><button type="button" class="language-option" ng-class="{active:salon.language===salon.languages[0].code}" ng-click="salon.setLanguage(salon.languages[0].code)"><span class="language-option-native">English</span><i class="bi bi-check2" ng-if="salon.language===salon.languages[0].code"></i></button><button type="button" class="language-option" ng-class="{active:salon.language===salon.languages[1].code}" ng-click="salon.setLanguage(salon.languages[1].code)"><span class="language-option-native">தமிழ்</span><i class="bi bi-check2" ng-if="salon.language===salon.languages[1].code"></i></button><button type="button" class="language-option" ng-class="{active:salon.language===salon.languages[2].code}" ng-click="salon.setLanguage(salon.languages[2].code)"><span class="language-option-native">हिन्दी</span><i class="bi bi-check2" ng-if="salon.language===salon.languages[2].code"></i></button></div></div><a class="nav-book" href="booking.html"><span>Book your visit</span><i class="bi bi-arrow-up-right"></i></a><a class="nav-cart" href="cart.html" aria-label="Shopping cart"><i class="bi bi-bag"></i><span class="cart-count" hidden>0</span></a>
             
           </div>
+
+
+
+          <h1></h1>
         </div>
       </div>
     </nav>
