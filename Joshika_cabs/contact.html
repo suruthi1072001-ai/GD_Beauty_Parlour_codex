@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Joshika Cabs</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./CSS/language.css">
+</head>
+<body>
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a href="https://wa.me/918925596048?text=Hello%20Joshika%20Cabs%2C%20I%20would%20like%20to%20enquire%20about%20your%20cab%20services."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="WhatsApp Chat">
+
+   <svg viewBox="0 0 32 32" width="35" height="35"
+        xmlns="http://www.w3.org/2000/svg">
+       <path fill="white" d="M16 .5C7.45.5.5 7.45.5 16c0 2.73.72 5.41 2.08 7.76L.4 31.5l7.94-2.08A15.45 15.45 0 0 0 16 31.5c8.55 0 15.5-6.95 15.5-15.5S24.55.5 16 .5zm0 28.2c-2.37 0-4.7-.64-6.72-1.85l-.48-.28-4.72 1.24 1.26-4.6-.31-.5A12.66 12.66 0 1 1 16 28.7zm6.96-9.48c-.38-.19-2.25-1.11-2.6-1.24-.35-.13-.6-.19-.85.19-.25.38-.98 1.24-1.2 1.49-.22.25-.44.28-.82.09-.38-.19-1.6-.59-3.05-1.88-1.13-1.01-1.9-2.25-2.12-2.63-.22-.38-.02-.58.17-.77.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.1-.19-.85-2.05-1.17-2.81-.31-.74-.63-.64-.85-.65h-.72c-.25 0-.66.09-1.01.47-.35.38-1.33 1.3-1.33 3.16s1.36 3.67 1.55 3.92c.19.25 2.68 4.09 6.49 5.74.91.39 1.62.63 2.18.8.92.29 1.76.25 2.42.15.74-.11 2.25-.92 2.57-1.81.32-.89.32-1.65.22-1.81-.09-.16-.35-.25-.73-.44z"/>
+   </svg>
+
+</a>
+<header>
+    
+        <div class="logo">
+
+            <img src="Images/JOSHIKA_CABS.png"
+                 alt="Joshika Cabs Logo"
+                 class="logo-img">
+
+            <span class="brand-name">
+                JOSHIKA <span>CABS</span>
+            </span>
+
+        </div>
+
+    <nav>
+        <a href="Main.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="vehicles.html">Our Cars</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+        <select class="language-select" data-language-select aria-label="Select language" data-no-translate>
+            <option value="en">English</option><option value="ta">தமிழ்</option><option value="hi">हिन्दी</option>
+        </select>
+    <a href="contact.html" class="book-btn">Book Your Ride</a>
+</header>
+
+<!-- FURTHER ENQUIRIES SECTION -->
+
+<section class="further-enquiries">
+
+    <h2>For Further Enquiries Please Contact Us</h2>
+
+    <p class="enquiry-description">
+        Please get in touch with us if you need any help or have any
+        queries about your trip. Our committed staff is available to
+        assist you in organizing the ideal vacation. Make your trip
+        fantasies come true by getting in touch with us right now!
+    </p>
+
+    <div class="enquiry-contact-container">
+
+        <!-- ADDRESS -->
+        <a class="enquiry-contact-card contact-card-link" href="https://www.google.com/maps/search/?api=1&query=1%2F12+Kallar+Street%2C+Katchaikatti%2C+T.Vadipatti%2C+Madurai+625218" target="_blank" rel="noopener noreferrer" aria-label="Open our address in Google Maps">
+
+            <div class="enquiry-icon">📍</div>
+
+            <h3>Our Address</h3>
+
+            <p>
+                1/12 Kallar Street,<br>
+                Katchaikatti, T.Vadipatti,<br>
+                Madurai - 625218.
+            </p>
+
+        </a>
+
+
+        <!-- PHONE -->
+        <div class="enquiry-contact-card">
+
+            <div class="enquiry-icon">📞</div>
+
+            <h3>Contact Number</h3>
+
+            <p>
+                <a href="tel:+917845676554">
+                    +91 78456 76554
+                </a>
+            </p>
+
+        </div>
+
+
+        <!-- EMAIL -->
+        <div class="enquiry-contact-card">
+
+            <div class="enquiry-icon">✉️</div>
+
+            <h3>Email Address</h3>
+
+            <p>
+                <a href="mailto:suruthi1072001@gmail.com">
+                    suruthi1072001@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<div id="enquiryModal">
+<section id="contact" class="booking-section">
+
+    <h2>Book Your Journey</h2>
+    <p class="booking-description">
+        Fill in your travel details. We will contact you shortly.
+    </p>
+
+    <form id="bookingForm" class="booking-form" novalidate>
+
+        <div class="form-group">
+            <label for="customerName">Customer Name <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="text" id="customerName"
+                placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="customerPhone">Mobile Number <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="tel" id="customerPhone"
+                placeholder="Enter 10 digit mobile number"
+                pattern="[0-9]{10}" maxlength="10" required>
+        </div>
+
+        <div class="form-group">
+            <label for="pickup">Pickup Location <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="text" id="pickup"
+                placeholder="Enter pickup location" required>
+        </div>
+
+        <div class="form-group">
+            <label for="destination">Destination <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="text" id="destination"
+                placeholder="Enter destination" required>
+        </div>
+
+        <div class="form-group">
+            <label for="travelDate">Travel Date <span class="required-mark" aria-hidden="true">*</span></label>
+
+            <input
+            type="date"
+            id="travelDate"
+            name="travelDate"
+            min=""
+            max="9999-12-31"
+            required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="travelTime">Pickup Time <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="time" id="travelTime" required>
+        </div>
+
+        <div class="form-group">
+            <label for="vehicle">Select Vehicle <span class="required-mark" aria-hidden="true">*</span></label>
+            <select id="vehicle" name="vehicle" required>
+                <option value="" disabled selected hidden>Select Vehicle</option>
+                <option value="Hyundai Aura - 4+1 Seater">Hyundai Aura - 4+1 Seater</option>
+                <option value="Suzuki Ertiga - 7+1 Seater">Suzuki Ertiga - 7+1 Seater</option>
+                <option value="Suzuki Dzire - 4+1 Seater">Suzuki Dzire - 4+1 Seater</option>
+                <option value="Toyota Innova Crysta - 7+1 Seater">Toyota Innova Crysta - 7+1 Seater</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="fuel">Fuel Type <span class="required-mark" aria-hidden="true">*</span></label>
+            <select id="fuel" name="fuel" required>
+                <option value="" disabled selected hidden>Select Fuel Type</option>
+                <option value="Petrol+CNG">Petrol+CNG</option>
+                <option value="Diesel+CNG">Diesel+CNG</option>
+                <option value="Petrol+Without CNG">Petrol+Without CNG</option>
+                <option value="Diesel+Without CNG">Diesel+Without CNG</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="tripType">Trip Type <span class="required-mark" aria-hidden="true">*</span></label>
+            <select id="tripType" required>
+                <option value="" disabled selected hidden>Select Trip Type</option>
+                <option value="Local Trips">Local Trips</option>
+                <option value="Outstation Trips">Outstation Trips</option>
+                <option value="Airport Pickup & Drop">Airport Pickup & Drop</option>
+                <option value="Railway Station Pickup">Railway Station Pickup</option>
+                <option value="Temple Tours">Temple Tours</option>
+                <option value="Family & Business Travel">Family & Business Travel</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="passengers">Number of Passengers <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="number" id="passengers"
+                min="1" max="8" placeholder="Enter passengers" required>
+        </div>
+
+        <div class="form-group full-width">
+            <label for="requirements">Additional Requirements</label>
+            <textarea id="requirements"
+                placeholder="Enter your requirements"></textarea>
+        </div>
+
+        <button type="submit" class="submit-enquiry full-width">
+            Send Enquiry on WhatsApp
+        </button>
+    </form>
+
+</section>
+</div>
+
+
+<footer>
+    <h3>JOSHIKA CABS</h3>
+    <p>Your Journey, Our Responsibility.</p>
+</footer>
+<script src="./JS/javacript.js"></script>
+<script src="./JS/language.js"></script>
+</body>
+</html>

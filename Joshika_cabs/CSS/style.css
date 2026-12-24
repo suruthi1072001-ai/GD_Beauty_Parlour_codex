@@ -1,0 +1,1384 @@
+
+/* =====================================
+   JOSHIKA CABS - PREMIUM WEBSITE
+   Theme: Black | Gold | White
+===================================== */
+
+
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+
+/* ROOT COLORS */
+
+:root {
+    --black: #080808;
+    --dark: #111111;
+    --gold: #D4AF37;
+    --light-gold: #F4D675;
+    --white: #ffffff;
+    --gray: #aaaaaa;
+}
+
+
+/* GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 100px 8%;
+}
+
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background: rgba(8, 8, 8, 0.96);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+
+/* LOGO */
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--white);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #dddddd;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+
+/* BOOK BUTTON */
+
+.book-btn {
+    background: var(--gold);
+    color: var(--black);
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+
+/* HERO SECTION */
+
+#home {
+    min-height: 78vh;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.95),
+            rgba(0,0,0,0.65),
+            rgba(0,0,0,0.25)
+        ),
+        url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1920')
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-content > p:first-child {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content h3 {
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #dddddd;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+
+/* HERO BUTTONS */
+
+.hero-content a {
+    display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 10px;
+    padding: 14px 28px;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.hero-content a:first-of-type {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.hero-content a:hover {
+    background: var(--white);
+    color: var(--black);
+    border-color: var(--white);
+    transform: translateY(-4px);
+}
+
+
+/* SECTION HEADINGS */
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section > p {
+    color: var(--gray);
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    background: var(--dark);
+    text-align: center;
+}
+
+#about p {
+    max-width: 850px;
+    margin: auto;
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 2;
+}
+
+
+/* VEHICLES SECTION */
+
+#vehicles {
+    background: var(--black);
+}
+
+.car-card {
+    display: inline-block;
+    vertical-align: top;
+    width: calc(50% - 20px);
+    margin: 10px;
+    padding: 35px;
+    background: #171717;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    transition: 0.4s;
+    text-align: center;
+}
+
+.car-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(212,175,55,0.12);
+}
+
+.car-card h3 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.car-card p {
+    color: #cccccc;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.car-card a {
+    display: inline-block;
+    margin-top: 20px;
+    background: var(--gold);
+    color: var(--black);
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.car-card a:hover {
+    background: var(--white);
+}
+
+
+/* SERVICES SECTION */
+
+#services {
+    background: var(--dark);
+    text-align: center;
+}
+
+.service-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 155px;
+    margin: 10px;
+    padding: 30px 20px;
+    background: #1b1b1b;
+    border-radius: 8px;
+    border: 1px solid #333333;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-7px);
+}
+
+.service-card h3 {
+    color: var(--gold);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* WHY CHOOSE US */
+
+#features {
+    text-align: center;
+    background: var(--black);
+}
+
+.feature-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 150px;
+    margin: 10px;
+    padding: 25px 18px;
+    background: #171717;
+    border-bottom: 3px solid var(--gold);
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    background: #222222;
+}
+
+.feature-card h3 {
+    color: var(--gold);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #bbbbbb;
+    font-size: 13px;
+}
+
+
+/* DRIVER SECTION */
+
+#driver {
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.88),
+            rgba(0,0,0,0.88)
+        ),
+        url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1600')
+        center/cover no-repeat;
+}
+
+#driver p {
+    color: #dddddd;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+
+/* CONTACT SECTION */
+
+#contact {
+    background: var(--dark);
+    text-align: center;
+}
+
+#contact p {
+    color: #cccccc;
+    margin-bottom: 15px;
+}
+
+#contact a {
+    display: inline-block;
+    margin: 15px 8px;
+    padding: 14px 30px;
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 800;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    background: var(--white);
+    transform: translateY(-4px);
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 35px 8%;
+    background: #050505;
+    border-top: 1px solid rgba(212,175,55,0.3);
+    text-align: center;
+}
+
+footer h3 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #888888;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+
+/* RESPONSIVE DESIGN - TABLET */
+
+@media (max-width: 992px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    section {
+        padding: 75px 5%;
+    }
+
+    .service-card,
+    .feature-card {
+        width: 45%;
+    }
+
+}
+
+
+/* RESPONSIVE DESIGN - MOBILE */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .book-btn {
+        display: none;
+    }
+
+    #home {
+        min-height: 68vh;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content h3 {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 65px 5%;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+    .car-card,
+    .service-card,
+    .feature-card {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    .hero-content a {
+        padding: 12px 18px;
+        font-size: 12px;
+    }
+
+}
+
+/* =================================
+   PREMIUM ENQUIRY MODAL
+================================= */
+
+.enquiry-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.88);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+}
+
+.enquiry-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.enquiry-box {
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #151515;
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+    padding: 35px;
+    position: relative;
+    transform: translateY(30px);
+    transition: 0.4s;
+}
+
+.enquiry-modal.active .enquiry-box {
+    transform: translateY(0);
+}
+
+.close-enquiry {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    background: none;
+    border: none;
+    color: #D4AF37;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.enquiry-tag {
+    color: #D4AF37;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.enquiry-box h2 {
+    color: #D4AF37;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    margin: 12px 0;
+}
+
+.enquiry-description {
+    color: #aaaaaa;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#enquiryForm {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+#enquiryForm input,
+#enquiryForm select {
+    width: 100%;
+    padding: 14px;
+    background: #222222;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    outline: none;
+    font-family: inherit;
+}
+
+#enquiryForm input:focus,
+#enquiryForm select:focus {
+    border-color: #D4AF37;
+}
+
+#enquiryForm input::placeholder {
+    color: #999999;
+}
+
+.submit-enquiry {
+    background: linear-gradient(135deg, #D4AF37, #F4D675);
+    color: #080808;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-enquiry:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secure-note {
+    color: #D4AF37;
+    font-size: 11px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* HEADER SCROLL */
+
+header.scrolled {
+    background: rgba(5, 5, 5, 0.98);
+    box-shadow: 0 5px 25px rgba(212, 175, 55, 0.12);
+}
+
+
+/* MOBILE MODAL */
+
+@media (max-width: 600px) {
+
+    .enquiry-box {
+        padding: 30px 20px;
+    }
+
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+}
+
+.brand-name {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.brand-name span {
+    color: #D4AF37;
+}
+
+/* BOOKING FORM DESIGN */
+
+.booking-section {
+    padding: 55px 8% 75px;
+    background: #111;
+    text-align: center;
+    color: #fff;
+}
+
+.booking-section h2 {
+    color: #d4af37;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.booking-description {
+    color: #ccc;
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+.booking-form {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    color: #d4af37;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background: #1c1c1c;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #d4af37;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.submit-enquiry {
+    padding: 16px;
+    background: #d4af37;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-enquiry:hover {
+    background: #f0cc50;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+    .booking-section {
+        padding: 65px 5%;
+    }
+
+    .booking-section h2 {
+        font-size: 30px;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+}
+/* WHATSAPP FLOATING BUTTON */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 65px;
+    height: 65px;
+
+    background: #25D366;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+
+    z-index: 999999;
+
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    background: #128C7E;
+    transform: scale(1.12);
+}
+
+.whatsapp-float svg {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .whatsapp-float {
+        width: 55px;
+        height: 55px;
+        right: 18px;
+        bottom: 20px;
+    }
+}
+
+/* =====================================
+   JOSHIKA CABS - 3D CAR ANIMATION
+===================================== */
+
+#home {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background-position: center 65%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+    transform: translateY(-48px);
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5.4vw, 68px);
+}
+
+.hero-car-container {
+    position: absolute;
+    right: 0;
+    bottom: 19%;
+    width: 45%;
+    max-width: 760px;
+    perspective: 1200px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.hero-car {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+
+    filter:
+        drop-shadow(0 25px 25px rgba(0,0,0,0.7))
+        drop-shadow(0 0 20px rgba(212,175,55,0.2));
+
+    animation: luxuryCar3D 5s ease-in-out infinite;
+}
+
+@keyframes luxuryCar3D {
+
+    0%, 100% {
+        transform: translate3d(0, 0, 0)
+                   rotateY(-5deg) scale(1);
+    }
+
+    50% {
+        transform: translate3d(-12px, -18px, 20px)
+                   rotateY(5deg) scale(1.04);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero-content {
+        transform: translateY(-8px);
+    }
+
+    .hero-car-container {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+}
+
+/* ACTIVE NAVIGATION GOLD EFFECT */
+
+header nav a {
+    color: #ffffff !important;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover,
+header nav a.active {
+    color: #D4AF37 !important;
+}
+
+header nav a.active {
+    font-weight: 700;
+}
+
+/* =================================
+   FURTHER ENQUIRIES SECTION
+================================= */
+
+.further-enquiries {
+    background: #111111;
+    padding: 32px 10% 25px;
+    text-align: center;
+}
+
+.further-enquiries h2 {
+    color: #d9b52f;
+    font-size: 38px;
+    margin: 0 0 15px;
+}
+
+.enquiry-description {
+    color: #dddddd;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto 24px;
+}
+
+.enquiry-contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.enquiry-contact-card {
+    background: #1c1c1c;
+    border: 1px solid #b99727;
+    border-radius: 12px;
+    padding: 35px 20px;
+    transition: 0.3s ease;
+}
+
+.enquiry-contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(217,181,47,0.2);
+}
+
+.enquiry-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.enquiry-contact-card h3 {
+    color: #d9b52f;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.enquiry-contact-card p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.enquiry-contact-card a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.enquiry-contact-card a:hover {
+    color: #d9b52f;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .further-enquiries {
+        padding: 30px 6% 22px;
+    }
+
+    .further-enquiries h2 {
+        font-size: 28px;
+    }
+
+    .enquiry-contact-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* SERVICE CARD IMAGES */
+
+.service-card {
+    overflow: hidden;
+    border-radius: 12px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    transition: 0.3s ease;
+}
+
+.service-image {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px 10px 0 0;
+}
+
+.service-card h3 {
+    color: #d9b52f;
+    padding: 15px 15px 5px;
+}
+
+.service-card p {
+    color: #ddd;
+    padding: 0 15px 20px;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #d9b52f;
+    box-shadow: 0 8px 25px rgba(217,181,47,0.2);
+}
+
+.car-360-view {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+}
+
+.car-360-view:active {
+    cursor: grabbing;
+}
+
+.car-360-view img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+}
+
+.view-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #d4af37;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.local-trip-overview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+  border: 1px solid #d4af37;
+}
+
+/* =================================
+   JOSHIKA CABS - SERVICES SECTION
+================================= */
+
+#services {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+#services > h2 {
+    grid-column: 1 / -1;
+    color: #d4af37;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+/* Service Card */
+
+.service-card {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 15px;
+
+    transition: 0.3s ease;
+}
+
+/* Clickable Card */
+
+.service-card-link {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Image Container */
+
+.service-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Card Content */
+
+.service-content {
+    padding: 15px 20px 20px;
+}
+
+.service-card h3 {
+    color: #d9b52f;
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.service-card p {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Hover Effect */
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 30px rgba(212,175,55,0.2);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    #services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 40px 5%;
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    #services {
+        grid-template-columns: 1fr;
+    }
+
+    #services > h2 {
+        font-size: 28px;
+    }
+
+}
+
+/* Keep every service card the same size, including the longer title. */
+#services {
+    grid-template-rows: auto repeat(2, 365px);
+    grid-auto-rows: auto;
+    align-items: stretch;
+    row-gap: 16px;
+    padding-top: 34px;
+}
+
+#services > h2 { margin-bottom: 8px; }
+
+#services .service-card-link {
+    height: 365px;
+}
+
+@media (max-width: 768px) {
+    #services { grid-template-rows: auto repeat(3, 365px); padding-top: 30px; }
+}
+
+@media (max-width: 480px) {
+    #services { grid-template-rows: auto repeat(6, 365px); }
+}
+
+#services .service-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+#services .service-image {
+    flex: 0 0 180px;
+}
+
+#services .service-content {
+    flex: 1;
+    min-height: 145px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+#services .service-card h3 {
+    font-size: clamp(16px, 1.12vw, 20px);
+    line-height: 1.35;
+    min-height: 2.7em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Contact actions, visible form requirements, and visual service / vehicle art */
+.contact-card-link { display: block; color: inherit; text-decoration: none; }
+.contact-card-link:hover { color: inherit; }
+.required-mark { color: #ffcf4a; }
+.field-error { color: #f0cc50; font-size: 13px; line-height: 1.4; margin-top: -3px; }
+.service-art { display: grid; place-items: center; position: relative; overflow: hidden;
+    background: radial-gradient(ellipse at 70% 95%, rgba(212,175,55,.36), transparent 48%), linear-gradient(135deg,#33301f,#121212 68%); }
+.service-art::before { content: ""; position: absolute; width: 72%; height: 36%; left: 14%; bottom: 19%;
+    border-radius: 55% 48% 22% 20%; background: linear-gradient(150deg,#f8f4e9,#a7a7a7 58%,#555);
+    box-shadow: inset 0 -10px 0 #272727, 0 18px 20px #000; transform: perspective(240px) rotateX(5deg); }
+.service-art::after { position: relative; z-index: 1; color: #d4af37; font-size: 42px; font-weight: 800;
+    text-shadow: 0 2px 12px #000; margin-top: -110px; }
+.station-art::after { content: "✦  TRAIN  ✦"; font-size: 19px; letter-spacing: 3px; }
+.temple-art { background: radial-gradient(ellipse at 50% 100%,rgba(212,175,55,.4),transparent 58%),linear-gradient(135deg,#3a2714,#111); }
+.temple-art::before { width: 25%; height: 55%; left: 37%; bottom: 16%; border-radius: 50% 50% 5% 5%; background: linear-gradient(90deg,#b27621,#f4d675,#875511); clip-path: polygon(50% 0,64% 17%,61% 27%,76% 41%,72% 51%,90% 68%,86% 100%,14% 100%,10% 68%,28% 51%,24% 41%,39% 27%,36% 17%); }
+.temple-art::after { content: "TEMPLE TOURS"; font-size: 19px; letter-spacing: 3px; }
+.business-art::after { content: "✦"; font-size: 56px; }
+.vehicle-art { height: 210px; margin: -35px -35px 25px; display: grid; place-items: center; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 82%,rgba(212,175,55,.28),transparent 55%),linear-gradient(145deg,#282828,#101010); }
+.vehicle-art::before { content: ""; width: 78%; height: 46%; background: linear-gradient(165deg,#f5f5f2 0 28%,#c7c9cc 29% 65%,#767a80 66% 78%,#24272b 79%);
+    clip-path: polygon(4% 58%,14% 49%,28% 19%,41% 12%,67% 15%,83% 42%,95% 50%,100% 78%,96% 91%,5% 91%,0 78%);
+    filter: drop-shadow(0 16px 13px #000); transform: perspective(350px) rotateY(-16deg) rotateX(5deg); }
+.vehicle-art::after { content: ""; position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #161616; left: 25%; bottom: 20%; box-shadow: 180px 0 #161616,0 0 0 7px #858585,180px 0 0 7px #858585; }
+.car-card { overflow: hidden; }
+.aura-3d-view {
+    position: relative;
+    margin: -35px -35px 25px;
+    height: 320px;
+    overflow: hidden;
+    perspective: 1100px;
+    transform-style: preserve-3d;
+    background: radial-gradient(ellipse at center, #393939, #151515 72%);
+    border-bottom: 1px solid rgba(212, 175, 55, .35);
+    cursor: grab;
+    touch-action: pan-y;
+}
+.aura-3d-view:active { cursor: grabbing; }
+.aura-3d-view img { object-fit: cover; }
+.aura-3d-view::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.08) 50%, transparent 65%);
+    opacity: .35;
+}
+.aura-3d-view img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: perspective(1100px) rotateX(0) rotateY(0) scale(.96);
+    transition: transform .2s ease-out;
+    will-change: transform;
+    user-select: none;
+    pointer-events: none;
+}
+.aura-view-hint {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    z-index: 2;
+    padding: 6px 10px;
+    color: #111;
+    background: #d4af37;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    pointer-events: none;
+}
+.car-card:nth-of-type(1) .vehicle-art::before { background: linear-gradient(165deg,#f5f5f2 0 28%,#c7c9cc 29% 65%,#767a80 66% 78%,#24272b 79%); }
+.hero-content > p:first-child { letter-spacing: 2.5px; font-size: 13px; }
+@media (max-width: 650px) {
+    .vehicle-art, .aura-3d-view { margin: -25px -25px 22px; }
+    .aura-3d-view { height: 230px; }
+}
+
+/* Pair the Aura and Ertiga cards across from each other. */
+#vehicles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 16px;
+    padding-top: 48px;
+}
+#vehicles > h2,
+#vehicles > p { grid-column: 1 / -1; }
+#vehicles > p { margin-bottom: 12px; }
+#vehicles .car-card { width: 100%; margin: 0; }
+@media (max-width: 800px) {
+    #vehicles { grid-template-columns: 1fr; gap: 16px; padding-top: 42px; }
+}
+
+/* Hide the baked-in corner branding on vehicle photos while retaining their studio background. */
+.image-corner-cover {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    width: 23%;
+    height: 22%;
+    background: radial-gradient(ellipse at 100% 0%, #17181a 0 48%, rgba(23, 24, 26, .94) 72%, transparent 100%);
+    pointer-events: none;
+}
+
+#contact { scroll-margin-top: 180px; }
+
+/* Keep the first content section compact and evenly spaced on every page. */
+#about,
+#vehicles,
+#services,
+.further-enquiries,
+.booking-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+@media (max-width: 768px) {
+    #about,
+    #vehicles,
+    #services,
+    .further-enquiries,
+    .booking-section {
+        padding-top: 32px;
+        padding-bottom: 36px;
+    }
+}

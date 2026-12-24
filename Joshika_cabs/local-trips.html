@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOSHIKA CABS | Local Trips 3D View</title>
+
+  <link rel="stylesheet" href="CSS/local-trips.css">
+
+  <!-- Three.js module imports -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="CSS/language.css">
+</head>
+
+<body>
+  <section class="local-trips-section">
+
+    <div class="section-heading">
+      <span class="small-heading">JOSHIKA CABS</span>
+      <h1>LOCAL <span>TRIPS</span></h1>
+      <p>Explore Your City with Comfort & Style</p>
+    </div>
+
+    <div class="showroom-container">
+
+      <div class="car-info">
+        <span class="gold-line"></span>
+        <h2>Experience Your Ride in 3D</h2>
+        <p>
+          Explore our vehicle from every angle.
+          Drag to rotate and zoom to discover the details.
+        </p>
+
+        <div class="features">
+          <div>✓ Comfortable Travel</div>
+          <div>✓ Safe & Secure</div>
+          <div>✓ On-Time Service</div>
+          <div>✓ Well-Maintained Vehicles</div>
+        </div>
+
+        <select class="language-select local-language-select" data-language-select aria-label="Select language" data-no-translate>
+          <option value="en">English</option><option value="ta">தமிழ்</option><option value="hi">हिन्दी</option>
+        </select>
+        <a href="tel:+917845676554" class="book-btn">
+          BOOK YOUR RIDE
+        </a>
+      </div>
+
+      <div class="viewer-area">
+
+        <div id="car3d-container">
+          <div id="loading-message">Loading 3D Car...</div>
+        </div>
+
+        <div class="viewer-controls">
+          <button id="zoomIn" aria-label="Zoom in">+</button>
+          <button id="zoomOut" aria-label="Zoom out">−</button>
+          <button id="resetView">RESET VIEW</button>
+        </div>
+
+        <div class="drag-hint">
+          ↔ DRAG TO ROTATE • PINCH TO ZOOM
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <script type="module" src="JS/local-trips.js"></script>
+
+  <script src="JS/language.js"></script>
+</body>
+</html>

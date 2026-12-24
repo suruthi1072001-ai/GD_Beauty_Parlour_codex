@@ -1,0 +1,137 @@
+.language-select {
+    flex: 0 0 auto;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+    padding: 8px 11px;
+    background: #111;
+    color: #fff;
+    font: 600 13px/1.2 Arial, sans-serif;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .2s ease, color .2s ease;
+}
+.language-select,
+header .book-btn {
+    box-sizing: border-box;
+    height: 50px;
+    font-size: 13px;
+}
+header .book-btn {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 0 14px;
+    white-space: nowrap;
+}
+.language-select:hover,
+.language-select:focus-visible {
+    background: #d4af37;
+    color: #080808;
+    outline: none;
+}
+.local-language-select {
+    margin: 0 10px 0 0;
+}
+html[lang="ta"] body {
+    font-family: "Noto Sans Tamil", "Latha", Arial, sans-serif;
+}
+html[lang="ta"] h1,
+html[lang="ta"] h2,
+html[lang="ta"] h3 {
+    font-family: "Noto Serif Tamil", "Noto Sans Tamil", "Latha", serif;
+}
+
+/* Keep the shared header geometry the same while translated labels change. */
+@media (min-width: 993px) {
+    header {
+        display: grid;
+        grid-template-columns: 360px minmax(500px, 1fr) 136px 200px;
+        align-items: center;
+        gap: 16px;
+    }
+
+    header .logo {
+        width: 360px;
+        min-width: 0;
+        flex-wrap: nowrap;
+        white-space: nowrap;
+    }
+
+    header .brand-name {
+        white-space: nowrap;
+        letter-spacing: 1px;
+    }
+
+    header nav {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        align-items: center;
+        gap: 0;
+        min-width: 0;
+    }
+
+    header nav a {
+        text-align: center;
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    header .language-select,
+    header .book-btn {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    header .book-btn { padding: 0 8px; }
+}
+
+@media (min-width: 993px) and (max-width: 1480px) {
+    header {
+        padding: 18px 5%;
+        grid-template-columns: minmax(290px, 1fr) 136px 200px;
+        grid-template-areas: "brand language booking" "navigation navigation navigation";
+        row-gap: 12px;
+        column-gap: 12px;
+    }
+
+    header .logo { grid-area: brand; width: auto; }
+    header nav { grid-area: navigation; }
+    header .language-select { grid-area: language; }
+    header .book-btn { grid-area: booking; }
+}
+
+@media (min-width: 601px) and (max-width: 1240px) {
+    header {
+        display: grid;
+        padding: 18px 5%;
+        grid-template-columns: minmax(190px, 1fr) 105px 150px;
+        grid-template-areas: "brand language booking" "navigation navigation navigation";
+        row-gap: 16px;
+    }
+
+    header .logo { grid-area: brand; width: auto; flex-wrap: nowrap; white-space: nowrap; }
+    header .logo-img { width: 50px; height: 50px; }
+    header .logo { gap: 8px; }
+    header .brand-name { font-size: 18px; letter-spacing: 0; }
+    header nav {
+        display: grid;
+        grid-area: navigation;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 0;
+    }
+    header nav a { text-align: center; white-space: nowrap; }
+    header .language-select { grid-area: language; width: 105px; }
+    header .book-btn { grid-area: booking; width: 150px; }
+}
+
+@media (max-width: 600px) {
+    header { display: flex; }
+    header .logo { width: auto; gap: 8px; }
+    header .logo-img { width: 56px; height: 56px; }
+    header .brand-name { font-size: 19px; letter-spacing: 0; }
+    header .brand-name { white-space: nowrap; }
+    header nav { display: flex; width: 100%; flex-wrap: wrap; }
+    header .language-select { margin-top: -4px; }
+}
